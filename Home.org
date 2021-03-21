@@ -1,4 +1,6 @@
 Welcome to the Peaceoperatives wiki!
 
 [[https://user-images.githubusercontent.com/49743516/111908034-40126780-8a8a-11eb-890e-09e0be7f4603.png]]
-This page shows the various buttons. The top logo is linked to the home page or the employees page where there is a table populated by the employees working for the peace operatives. The add button below the table lets the user add new members into the employees.
+This page shows the various buttons present in the current state of the application. The top logo is linked to the home page or the employees page where there is a table populated by the employees working for the peace operatives. 
+
+The add button below the table redirects the user to an add-user page which lets the user add new members into the employees.
