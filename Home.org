@@ -1,4 +1,4 @@
 Welcome to the Peaceoperatives wiki!
-<a href="https://ibb.co/pvhcw4G"><img src="https://i.ibb.co/Z625Xct/tempsnip.png" alt="tempsnip" border="0"></a>
 
+[url=https://ibb.co/pvhcw4G][img]https://i.ibb.co/pvhcw4G/tempsnip.png[/img][/url]
 This page shows the various buttons. The top logo is linked to the home page or the employees page where there is a table populated by the employees working for the peace operatives. The add button below the table lets the user add new members into the employees.
